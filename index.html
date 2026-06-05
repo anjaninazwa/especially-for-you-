@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday 💙</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+height:100vh;
+overflow:hidden;
+font-family:'Poppins',sans-serif;
+background:linear-gradient(180deg,#dcecff,#c8def5,#b6d4f5);
+display:flex;
+justify-content:center;
+align-items:center;
+position:relative;
+}
+
+/* dreamy background */
+
+.bg-glow{
+position:absolute;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:-3;
+}
+
+.glow{
+position:absolute;
+border-radius:50%;
+filter:blur(90px);
+opacity:0.5;
+animation:float 12s ease-in-out infinite;
+}
+
+.glow1{
+width:320px;
+height:320px;
+background:#ffffff;
+top:-80px;
+left:-70px;
+}
+
+.glow2{
+width:300px;
+height:300px;
+background:#b8dbff;
+bottom:-80px;
+right:-70px;
+animation-delay:3s;
+}
+
+@keyframes float{
+0%,100%{
+transform:translateY(0px);
+}
+50%{
+transform:translateY(-30px);
+}
+}
+
+/* opening */
+
+#opening{
+position:absolute;
+width:100%;
+height:100%;
+background:linear-gradient(180deg,#cce4ff,#b9d7f8);
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+z-index:10;
+transition:1.2s;
+cursor:pointer;
+}
+
+#opening h1{
+font-family:'Great Vibes',cursive;
+font-size:68px;
+color:white;
+text-shadow:0 0 18px rgba(255,255,255,0.7);
+margin-bottom:12px;
+animation:fade 2s ease infinite alternate;
+}
+
+#opening p{
+letter-spacing:3px;
+font-size:14px;
+color:white;
+opacity:0.9;
+}
+
+@keyframes fade{
+from{
+opacity:0.7;
+}
+to{
+opacity:1;
+}
+}
+
+/* card */
+
+.card{
+width:90%;
+max-width:430px;
+padding:35px;
+border-radius:32px;
+background:rgba(255,255,255,0.18);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,0.3);
+box-shadow:0 10px 40px rgba(0,0,0,0.08);
+text-align:center;
+animation:cardShow 2s ease;
+}
+
+@keyframes cardShow{
+from{
+opacity:0;
+transform:translateY(40px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.title{
+font-family:'Great Vibes',cursive;
+font-size:58px;
+margin-bottom:10px;
+color:white;
+text-shadow:0 0 12px rgba(255,255,255,0.5);
+}
+
+.subtitle{
+font-size:14px;
+opacity:1;
+color:#4d6b88;
+margin-bottom:28px;
+}
+
+.message{
+font-size:14px;
+line-height:2;
+opacity:1;
+color:#36506b;
+font-weight:500;
+}
+
+.footer{
+margin-top:28px;
+font-size:12px;
+opacity:0.9;
+color:#55718d;
+}
+
+/* balloons */
+
+.balloon{
+position:absolute;
+bottom:-180px;
+font-size:42px;
+animation:fly linear infinite;
+opacity:0.8;
+}
+
+.balloon1{
+left:10%;
+animation-duration:14s;
+}
+
+.balloon2{
+left:28%;
+animation-duration:18s;
+animation-delay:2s;
+}
+
+.balloon3{
+left:70%;
+animation-duration:16s;
+animation-delay:4s;
+}
+
+.balloon4{
+left:90%;
+animation-duration:20s;
+animation-delay:1s;
+}
+
+@keyframes fly{
+0%{
+transform:translateY(0) rotate(0deg);
+}
+100%{
+transform:translateY(-130vh) rotate(15deg);
+}
+}
+
+/* sparkles */
+
+.sparkle{
+position:absolute;
+width:5px;
+height:5px;
+background:white;
+border-radius:50%;
+animation:sparkle 4s ease-in-out infinite;
+opacity:0.8;
+}
+
+@keyframes sparkle{
+0%,100%{
+transform:scale(0.5);
+opacity:0.2;
+}
+50%{
+transform:scale(1.8);
+opacity:1;
+}
+}
+
+/* music button */
+
+.music-btn{
+position:absolute;
+top:18px;
+right:18px;
+width:48px;
+height:48px;
+border:none;
+border-radius:50%;
+background:rgba(255,255,255,0.2);
+backdrop-filter:blur(10px);
+font-size:18px;
+color:white;
+cursor:pointer;
+box-shadow:0 0 15px rgba(255,255,255,0.2);
+}
+
+/* responsive */
+
+@media(max-width:500px){
+
+.title{
+font-size:50px;
+}
+
+.card{
+padding:28px;
+}
+
+#opening h1{
+font-size:58px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg-glow">
+<div class="glow glow1"></div>
+<div class="glow glow2"></div>
+</div>
+
+<!-- floating decorations -->
+
+<div class="balloon balloon1">🎈</div>
+<div class="balloon balloon2">🩵</div>
+<div class="balloon balloon3">💐</div>
+<div class="balloon balloon4">🎂</div>
+
+<!-- sparkles -->
+
+<div class="sparkle" style="top:20%;left:15%;"></div>
+<div class="sparkle" style="top:35%;left:80%;"></div>
+<div class="sparkle" style="top:70%;left:20%;"></div>
+<div class="sparkle" style="top:60%;left:75%;"></div>
+<div class="sparkle" style="top:45%;left:50%;"></div>
+
+<!-- opening screen -->
+
+<div id="opening">
+<h1>for you 💙</h1>
+<p>tap anywhere to open</p>
+</div>
+
+<!-- music -->
+
+<button class="music-btn" onclick="toggleMusic()">♫</button>
+
+<audio id="music" loop>
+<source src="https://files.catbox.moe/9l4m6v.mp3" type="audio/mp3">
+</audio>
+
+<!-- birthday card -->
+
+<div class="card">
+
+<div class="title">
+Happy Birthday
+</div>
+
+<div class="subtitle">
+a little digital letter made specially for you ✨
+</div>
+
+<div class="message">
+
+happy birthdayyy 🎂💙
+<br><br>
+
+selamat bertambah umur yaa,
+semoga di umur yang baru ini
+semua hal baik makin banyak datang ke hidup kamu.
+<br><br>
+
+i hope this year treats you more gently,
+gives you more happiness,
+and brings you closer to everything you've been hoping for ✨
+<br><br>
+
+makasih juga karena udah jadi orang baik sejauh ini.
+serius, dunia butuh lebih banyak orang kaya kamu 😼
+<br><br>
+
+semoga kesehatan,
+keberuntungan,
+dan hal-hal kecil yang bikin kamu seneng
+ga pernah jauh dari kamu yaa 💐
+<br><br>
+
+enjoy your special day,
+don't forget to smile today 🩵
+
+</div>
+
+<div class="footer">
+made with love 💐
+</div>
+
+</div>
+
+<script>
+
+const opening = document.getElementById("opening");
+const music = document.getElementById("music");
+
+opening.addEventListener("click", ()=>{
+
+opening.style.opacity = "0";
+
+setTimeout(()=>{
+opening.style.display = "none";
+},1200);
+
+music.play();
+
+});
+
+function toggleMusic(){
+
+if(music.paused){
+music.play();
+}else{
+music.pause();
+}
+
+}
+
+</script>
+
+</body>
+</html>
